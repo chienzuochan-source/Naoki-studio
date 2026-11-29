@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" role="img" aria-label="A shop front">
+  <rect width="200" height="140" rx="12" fill="#e8f0fe"/>
+  <rect x="40" y="48" width="120" height="76" fill="#fff" stroke="#1c2433" stroke-width="3"/>
+  <path d="M34 30 h132 l8 22 h-148z" fill="#1a73e8"/>
+  <path d="M42 52 a11 9 0 0 0 22 0 a11 9 0 0 0 22 0 a11 9 0 0 0 22 0 a11 9 0 0 0 22 0 a11 9 0 0 0 22 0" fill="#fff" stroke="#1a73e8" stroke-width="3"/>
+  <rect x="56" y="74" width="40" height="30" rx="3" fill="#aecbfa"/>
+  <rect x="108" y="74" width="34" height="50" fill="#fbbc04"/>
+  <circle cx="134" cy="100" r="3" fill="#1c2433"/>
+  <rect x="20" y="124" width="160" height="4" rx="2" fill="#1c2433"/>
+</svg>

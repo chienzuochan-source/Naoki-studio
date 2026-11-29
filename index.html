@@ -34,7 +34,10 @@
     nav a { color: var(--muted); text-decoration: none; margin-left: 20px; font-weight: 500; }
     nav a:hover { color: var(--blue); }
 
-    .hero { padding: 80px 0 64px; text-align: center; }
+    .hero { padding: 64px 0 56px; text-align: center; }
+    .hero-img { width: 100%; max-width: 520px; height: auto; display: block; margin: 36px auto 0; }
+    .card-img { width: 100%; height: auto; display: block; border-radius: 10px; margin-bottom: 12px; }
+    .about-img { width: 100%; max-width: 360px; height: auto; display: block; margin: 0 auto 20px; }
     .hero h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin: 0 0 16px; }
     .hero p { font-size: 1.15rem; color: var(--muted); max-width: 620px; margin: 0 auto 28px; }
     .btn {
@@ -107,6 +110,7 @@
       <h1>Helping local businesses get online</h1>
       <p>I build simple, friendly websites for local shops and small businesses, so more customers can find you.</p>
       <a class="btn" href="#contact">Get in touch</a>
+      <img class="hero-img" src="images/hero.svg" alt="A laptop and phone showing a shop website">
     </div>
 
     <section id="services">
@@ -114,17 +118,17 @@
         <h2>What I can do for you</h2>
         <div class="grid">
           <div class="card">
-            <div class="icon">🏪</div>
+            <img class="card-img" src="images/shop.svg" alt="A shop front">
             <h3>Business websites</h3>
             <p>A clean website that shows who you are, what you sell, and how to find you.</p>
           </div>
           <div class="card">
-            <div class="icon">📱</div>
+            <img class="card-img" src="images/devices.svg" alt="A computer, tablet and phone">
             <h3>Works on phones</h3>
             <p>Your site will look great on phones, tablets and computers.</p>
           </div>
           <div class="card">
-            <div class="icon">✉️</div>
+            <img class="card-img" src="images/mail.svg" alt="An envelope being sent">
             <h3>Contact forms</h3>
             <p>Let customers message you straight from your website.</p>
           </div>
@@ -135,6 +139,7 @@
     <section id="about">
       <div class="wrap about">
         <h2>About me</h2>
+        <img class="about-img" src="images/studio.svg" alt="A design studio desk with a computer, colour palette and pencils">
         <p>Hi! My name is <strong>Naoki Chan</strong> and I'm <strong><span id="age">11</span> years old</strong>.
           I started Naoki Studio to help local shops and businesses get online. I love building websites
           and I'd love to build one for you!</p>

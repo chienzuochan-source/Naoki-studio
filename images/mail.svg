@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" role="img" aria-label="An envelope being sent">
+  <rect width="200" height="140" rx="12" fill="#fef7e0"/>
+  <path d="M24 46 h26 M16 62 h30 M28 78 h18" stroke="#f9ab00" stroke-width="5" stroke-linecap="round"/>
+  <rect x="60" y="32" width="116" height="78" rx="8" fill="#fff" stroke="#1c2433" stroke-width="3"/>
+  <path d="M62 36 l56 42 l56 -42" fill="none" stroke="#1a73e8" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="170" cy="36" r="14" fill="#1a73e8"/>
+  <path d="M163 36 l5 5 l9 -10" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

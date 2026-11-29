@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" role="img" aria-label="A laptop and phone showing a shop website">
+  <circle cx="280" cy="180" r="170" fill="#e8f0fe"/>
+  <circle cx="470" cy="70" r="22" fill="#fbbc04" opacity=".85"/>
+  <circle cx="90" cy="300" r="14" fill="#34a853" opacity=".7"/>
+  <!-- laptop -->
+  <rect x="110" y="70" width="320" height="200" rx="14" fill="#1c2433"/>
+  <rect x="122" y="82" width="296" height="176" rx="6" fill="#fff"/>
+  <rect x="122" y="82" width="296" height="22" rx="6" fill="#f1f3f4"/>
+  <circle cx="134" cy="93" r="4" fill="#ea4335"/><circle cx="146" cy="93" r="4" fill="#fbbc04"/><circle cx="158" cy="93" r="4" fill="#34a853"/>
+  <rect x="136" y="116" width="268" height="58" rx="6" fill="#1a73e8"/>
+  <rect x="150" y="130" width="120" height="10" rx="5" fill="#fff"/>
+  <rect x="150" y="148" width="80" height="8" rx="4" fill="#aecbfa"/>
+  <path d="M340 160 l22 -26 l22 26z" fill="#fff" opacity=".9"/><path d="M330 166 h64 v6 h-64z" fill="#fff" opacity=".9"/>
+  <rect x="136" y="184" width="82" height="60" rx="6" fill="#e8f0fe"/>
+  <rect x="229" y="184" width="82" height="60" rx="6" fill="#fef7e0"/>
+  <rect x="322" y="184" width="82" height="60" rx="6" fill="#e6f4ea"/>
+  <circle cx="177" cy="206" r="10" fill="#1a73e8"/><circle cx="270" cy="206" r="10" fill="#f9ab00"/><circle cx="363" cy="206" r="10" fill="#34a853"/>
+  <rect x="150" y="224" width="54" height="6" rx="3" fill="#9aa5b8"/><rect x="243" y="224" width="54" height="6" rx="3" fill="#9aa5b8"/><rect x="336" y="224" width="54" height="6" rx="3" fill="#9aa5b8"/>
+  <path d="M80 270 h380 l-20 22 h-340z" fill="#5b6678"/>
+  <rect x="240" y="270" width="60" height="6" rx="3" fill="#3c4555"/>
+  <!-- phone -->
+  <rect x="420" y="150" width="88" height="160" rx="14" fill="#1c2433"/>
+  <rect x="428" y="164" width="72" height="132" rx="6" fill="#fff"/>
+  <rect x="434" y="172" width="60" height="34" rx="4" fill="#1a73e8"/>
+  <rect x="440" y="182" width="36" height="6" rx="3" fill="#fff"/>
+  <rect x="434" y="214" width="60" height="22" rx="4" fill="#e8f0fe"/>
+  <rect x="434" y="242" width="60" height="22" rx="4" fill="#fef7e0"/>
+  <rect x="444" y="272" width="40" height="14" rx="7" fill="#1a73e8"/>
+  <!-- sparkles -->
+  <path d="M70 110 l6 14 l14 6 l-14 6 l-6 14 l-6 -14 l-14 -6 l14 -6z" fill="#1a73e8"/>
+  <path d="M500 330 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4 l9 -4z" fill="#1a73e8" opacity=".6"/>
+</svg>
