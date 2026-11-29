@@ -252,6 +252,26 @@
       document.getElementById('year').textContent = now.getFullYear();
     })();
 
+    // If sending fails, show the real reason and a backup button that opens the visitor's email app.
+    function showError(reason) {
+      var form = document.getElementById('contact-form');
+      var status = document.getElementById('status');
+      var mailto = 'mailto:chienzuo.chan@gmail.com'
+        + '?subject=' + encodeURIComponent('Website enquiry for Naoki Studio')
+        + '&body=' + encodeURIComponent(form.message.value + '\n\nReply to: ' + form.email.value);
+      var why = reason ? ' (' + reason + ')' : '';
+      if (location.protocol === 'file:') {
+        why = ' (the form only works once the website is online, not when the file is opened on a computer)';
+      }
+      status.className = 'status err';
+      status.innerHTML = '';
+      status.appendChild(document.createTextNode('Sorry, the message could not be sent' + why + '. '));
+      var link = document.createElement('a');
+      link.href = mailto;
+      link.textContent = 'Click here to send it from your email app instead.';
+      status.appendChild(link);
+    }
+
     // Sends the message to Naoki's Gmail inbox using FormSubmit.
     document.getElementById('contact-form').addEventListener('submit', function (e) {
       e.preventDefault();
@@ -281,13 +301,10 @@
             status.textContent = 'Thanks! Your message was sent. I\'ll reply soon.';
             form.reset();
           } else {
-            throw new Error(data.message || 'Failed');
+            showError(data.message);
           }
         })
-        .catch(function () {
-          status.className = 'status err';
-          status.textContent = 'Sorry, something went wrong. Please email me directly at chienzuo.chan@gmail.com.';
-        })
+        .catch(function () { showError(); })
         .finally(function () {
           btn.disabled = false;
           btn.textContent = 'Send';
