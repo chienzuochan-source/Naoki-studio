@@ -87,6 +87,36 @@
     .status.err { color: var(--err); }
     .hp { display: none; }
 
+    /* Pricing */
+    .pricing { max-width: 720px; margin: 0 auto; }
+    .price-card {
+      background: var(--card); border: 2px solid var(--blue); border-radius: 16px;
+      padding: 32px; text-align: center; box-shadow: 0 8px 24px rgba(26,115,232,.12);
+    }
+    .badge {
+      display: inline-block; background: #e8f0fe; color: var(--blue); font-weight: 700;
+      font-size: .85rem; padding: 4px 12px; border-radius: 999px; margin-bottom: 8px;
+    }
+    .price-card h3 { font-size: 1.5rem; margin: 4px 0; }
+    .price { font-size: 2.4rem; font-weight: 800; color: var(--blue); margin: 8px 0 0; }
+    .price-note { color: var(--muted); margin: 0 0 20px; }
+    .includes { list-style: none; padding: 0; margin: 0 auto 24px; max-width: 360px; text-align: left; }
+    .includes li { padding: 8px 0 8px 32px; position: relative; border-bottom: 1px solid var(--border); }
+    .includes li:last-child { border-bottom: 0; }
+    .includes li::before {
+      content: "✓"; position: absolute; left: 0; top: 8px; width: 22px; height: 22px; border-radius: 50%;
+      background: var(--blue); color: #fff; font-size: .8rem; font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; margin-top: 28px; }
+    .step { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; text-align: center; }
+    .step .num {
+      width: 36px; height: 36px; border-radius: 50%; background: var(--blue); color: #fff;
+      font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 0 auto 8px;
+    }
+    .step h4 { margin: 0 0 4px; }
+    .step p { margin: 0; color: var(--muted); font-size: .95rem; }
+
     footer { text-align: center; padding: 32px 0; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--border); }
 
     @media (max-width: 560px) {
@@ -101,6 +131,7 @@
       <a class="logo" href="#"><img src="images/logo-mark.svg" alt="">Naoki <span>Studio</span></a>
       <nav>
         <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -133,6 +164,43 @@
             <img class="card-img" src="images/mail.svg" alt="An envelope being sent">
             <h3>Contact forms</h3>
             <p>Let customers message you straight from your website.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="wrap pricing">
+        <h2>Pricing</h2>
+        <div class="price-card">
+          <span class="badge">No upfront cost</span>
+          <h3>Standard Website</h3>
+          <p class="price">$0 to start</p>
+          <p class="price-note">I build your website first. You only pay if you love it and decide to go ahead.</p>
+          <ul class="includes">
+            <li>Landing page – your welcome page</li>
+            <li>Product info – show what you sell</li>
+            <li>Contact me – customers can message you</li>
+            <li>Works on phones, tablets and computers</li>
+          </ul>
+          <a class="btn" href="#contact">Get started free</a>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <div class="num">1</div>
+            <h4>Tell me about your business</h4>
+            <p>Send me a message with what you sell and what you'd like.</p>
+          </div>
+          <div class="step">
+            <div class="num">2</div>
+            <h4>I build your website</h4>
+            <p>You pay nothing while I build it.</p>
+          </div>
+          <div class="step">
+            <div class="num">3</div>
+            <h4>You decide</h4>
+            <p>Love it? Pay and it's yours. Not for you? You don't pay anything.</p>
           </div>
         </div>
       </div>
