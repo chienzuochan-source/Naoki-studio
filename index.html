@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Naoki Studio – Websites for Local Businesses</title>
+  <meta name="description" content="Naoki Studio builds simple, friendly websites that help local shops and small businesses get online.">
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --card: #ffffff;
+      --text: #1c2433;
+      --muted: #5b6678;
+      --blue: #1a73e8;
+      --blue-dark: #1558b0;
+      --border: #dde3ec;
+      --ok: #1e8e3e;
+      --err: #d93025;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+    header { background: var(--card); border-bottom: 1px solid var(--border); }
+    header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .logo { font-weight: 800; font-size: 1.25rem; color: var(--text); text-decoration: none; }
+    .logo span { color: var(--blue); }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 20px; font-weight: 500; }
+    nav a:hover { color: var(--blue); }
+
+    .hero { padding: 80px 0 64px; text-align: center; }
+    .hero h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin: 0 0 16px; }
+    .hero p { font-size: 1.15rem; color: var(--muted); max-width: 620px; margin: 0 auto 28px; }
+    .btn {
+      display: inline-block; background: var(--blue); color: #fff; border: 0;
+      padding: 12px 26px; border-radius: 8px; font-size: 1rem; font-weight: 600;
+      text-decoration: none; cursor: pointer;
+    }
+    .btn:hover { background: var(--blue-dark); }
+
+    section { padding: 56px 0; }
+    h2 { font-size: 1.8rem; margin: 0 0 24px; text-align: center; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px;
+    }
+    .card .icon { font-size: 2rem; }
+    .card h3 { margin: 8px 0; }
+    .card p { margin: 0; color: var(--muted); }
+
+    .about { max-width: 680px; margin: 0 auto; text-align: center; font-size: 1.1rem; }
+
+    .contact { max-width: 600px; margin: 0 auto; }
+    .email-line { text-align: center; font-size: 1.15rem; margin-bottom: 20px; }
+    .email-line a { color: var(--blue); font-weight: 600; text-decoration: none; }
+    label { display: block; font-weight: 600; margin-bottom: 6px; }
+    input[type=email], input[type=text] {
+      width: 100%; padding: 12px; border: 1px solid var(--border); border-radius: 8px;
+      font: inherit; margin-bottom: 16px; background: #fff;
+    }
+    .message-box { position: relative; }
+    .message-box textarea {
+      width: 100%; min-height: 200px; padding: 14px 14px 64px; border: 1px solid var(--border);
+      border-radius: 10px; font: inherit; resize: vertical; background: #fff;
+    }
+    input:focus, textarea:focus { outline: 2px solid var(--blue); border-color: var(--blue); }
+    /* Blue Send button in the bottom-left corner of the typing box */
+    .message-box .send {
+      position: absolute; left: 12px; bottom: 16px;
+      padding: 8px 22px;
+    }
+    .send:disabled { opacity: .6; cursor: wait; }
+    .status { margin-top: 12px; font-weight: 600; min-height: 1.6em; }
+    .status.ok { color: var(--ok); }
+    .status.err { color: var(--err); }
+    .hp { display: none; }
+
+    footer { text-align: center; padding: 32px 0; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--border); }
+
+    @media (max-width: 560px) {
+      nav a { margin-left: 12px; font-size: .95rem; }
+      .hero { padding: 56px 0 40px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="logo" href="#">Naoki <span>Studio</span></a>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero wrap">
+      <h1>Helping local businesses get online</h1>
+      <p>I build simple, friendly websites for local shops and small businesses, so more customers can find you.</p>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+
+    <section id="services">
+      <div class="wrap">
+        <h2>What I can do for you</h2>
+        <div class="grid">
+          <div class="card">
+            <div class="icon">🏪</div>
+            <h3>Business websites</h3>
+            <p>A clean website that shows who you are, what you sell, and how to find you.</p>
+          </div>
+          <div class="card">
+            <div class="icon">📱</div>
+            <h3>Works on phones</h3>
+            <p>Your site will look great on phones, tablets and computers.</p>
+          </div>
+          <div class="card">
+            <div class="icon">✉️</div>
+            <h3>Contact forms</h3>
+            <p>Let customers message you straight from your website.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about">
+        <h2>About me</h2>
+        <p>Hi! My name is <strong>Naoki Chan</strong> and I'm <strong><span id="age">11</span> years old</strong>.
+          I started Naoki Studio to help local shops and businesses get online. I love building websites
+          and I'd love to build one for you!</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap contact">
+        <h2>Contact me</h2>
+        <p class="email-line">Email: <a href="mailto:chienzuo.chan@gmail.com">chienzuo.chan@gmail.com</a></p>
+
+        <form id="contact-form">
+          <label for="reply">Your email (so I can reply)</label>
+          <input type="email" id="reply" name="email" placeholder="you@example.com" required>
+
+          <label for="message">Your message</label>
+          <div class="message-box">
+            <textarea id="message" name="message" placeholder="Tell me about your business and what kind of website you'd like..." required></textarea>
+            <button type="submit" class="btn send" id="send">Send</button>
+          </div>
+          <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+          <p class="status" id="status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; <span id="year">2026</span> Naoki Studio
+  </footer>
+
+  <script>
+    // Age updates automatically every year on February 26th.
+    (function () {
+      var now = new Date();
+      var age = now.getFullYear() - 2015;
+      var hadBirthday = now.getMonth() > 1 || (now.getMonth() === 1 && now.getDate() >= 26);
+      if (!hadBirthday) age -= 1;
+      document.getElementById('age').textContent = age;
+      document.getElementById('year').textContent = now.getFullYear();
+    })();
+
+    // Sends the message to Naoki's Gmail inbox using FormSubmit.
+    document.getElementById('contact-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var form = e.target;
+      var btn = document.getElementById('send');
+      var status = document.getElementById('status');
+      btn.disabled = true;
+      btn.textContent = 'Sending...';
+      status.className = 'status';
+      status.textContent = '';
+
+      fetch('https://formsubmit.co/ajax/chienzuo.chan@gmail.com', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({
+          email: form.email.value,
+          message: form.message.value,
+          _honey: form._honey.value,
+          _subject: 'New message from your Naoki Studio website',
+          _template: 'table'
+        })
+      })
+        .then(function (r) { return r.json(); })
+        .then(function (data) {
+          if (data.success === 'true' || data.success === true) {
+            status.className = 'status ok';
+            status.textContent = 'Thanks! Your message was sent. I\'ll reply soon.';
+            form.reset();
+          } else {
+            throw new Error(data.message || 'Failed');
+          }
+        })
+        .catch(function () {
+          status.className = 'status err';
+          status.textContent = 'Sorry, something went wrong. Please email me directly at chienzuo.chan@gmail.com.';
+        })
+        .finally(function () {
+          btn.disabled = false;
+          btn.textContent = 'Send';
+        });
+    });
+  </script>
+</body>
+</html>
